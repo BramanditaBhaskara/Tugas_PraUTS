@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "title": "Lemari",
+    "price": 50000,
+    "image": "https://d2xjmi1k71iy2m.cloudfront.net/dairyfarm/id/images/631/1163155_PE890133_S4.jpg",
+    "category": "Furniture",
+    "description": "Ini produk 1"
+  },
+  {
+    "id": 2,
+    "title": "Celana Panjang",
+    "price": 120000,
+    "image": "https://www.russ.co.id/cdn/shop/products/ginee_20230224120302983_4147278994_800x.jpg?v=1739796161",
+    "category": "Pakaian",
+    "description": "Ini produk 2"
+  },
+  {
+    "id": 3,
+    "title": "Televisi",
+    "price": 250000,
+    "image": "https://www.foto.arahkita.com/2021/09/17/445-tv_led_memang_punya_berbagai_komponen_perangkat_yang_jauh_lebih_baik_daripada_je.jpg",
+    "category": "Elektronik",
+    "description": "Ini produk 3"
+  }
+]
